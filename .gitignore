@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# IDE / SO
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+
+# DB binaria: regenerable en <2s desde el CSV
+analisis.duckdb
+analisis.duckdb.wal
